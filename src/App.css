@@ -1,38 +1,190 @@
-.App {
-  text-align: center;
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+:root {
+  --green: rgba(50, 212, 50, 0.685);
+  --red: rgba(238, 59, 59, 0.671);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+html {
+  font-size: 62.5%;
 }
 
-.App-header {
-  background-color: #282c34;
+body {
+  min-height: 100vh;
+  min-width: 100%;
+  /*  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;*/
+}
+
+.app {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+}
+
+.navbar {
+  background-color: plum;
+  min-width: 100%;
+  height: 5rem;
+  font-size: 1.8rem;
+  display: grid;
+  grid-auto-flow: column;
   align-items: center;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+}
+
+.main-container {
+  display: grid;
+  grid-template-columns: 9rem 1fr 40rem;
+  flex: 1;
+}
+
+.sidebar {
+  background-color: aliceblue;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.sidebar > button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.5rem;
+
+  gap: 1rem;
+  margin: 50px 0px;
+}
+
+.tables,
+.foods {
+  background-color: rgba(243, 184, 184, 0.308);
+  font-size: 1.5rem;
+
+  width: 100%;
+  height: 100%;
+  display: grid;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: flex-start;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
 }
 
-.App-link {
-  color: #61dafb;
+.table {
+  padding: 3rem;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.table-btn {
+  background: none;
+  border: none;
+  font-size: 3rem;
+  cursor: pointer;
+}
+
+.food-item {
+  background-color: whitesmoke;
+  height: 28rem;
+  width: 20rem;
+  display: flex;
+  flex-direction: column;
+  margin: 1rem;
+  border-radius: 1rem;
+}
+
+.food-item > img {
+  height: 55%;
+  width: 80%;
+  align-self: center;
+}
+
+.food-item > p {
+  padding: 0.5rem;
+}
+
+.food-btn-container {
+  display: flex;
+  justify-content: space-around;
+}
+
+.food-btn {
+  height: 3rem;
+  width: 3rem;
+  border-radius: 50%;
+  margin-top: 1rem;
+  padding: 0.5rem;
+  border: none;
+  text-align: center;
+  font-size: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.food-add-btn {
+  background-color: var(--green);
+}
+
+.food-remove-btn {
+  background-color: var(--red);
+}
+
+.check {
+  background-color: azure;
+  font-size: 2rem;
+}
+
+.check-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.check-item {
+  display: flex;
+  justify-content: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.check-item-price {
+  margin-left: auto;
+}
+
+.check-buttons {
+  width: 100%;
+  margin-top: auto;
+  align-self: center;
+  display: flex;
+  justify-content: space-around;
+  padding: 2rem;
+}
+
+.check-button {
+  width: 20%;
+  height: 3rem;
+  border-radius: 20%;
+}
+
+.check-button-pay {
+  background-color: var(--green);
+}
+.check-button-delete {
+  background-color: var(--red);
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
 }
